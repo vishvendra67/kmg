@@ -1,0 +1,29 @@
+.cry{
+	text-align:center;
+	background-color:brown;
+	width:20%;
+	margin-left:550px;
+}
+.navbar a{
+	color:blue;
+	text-decoration:none;
+	display:block;
+	text-align:center;
+}
+.navbar ul{
+	list-style-type:none;
+	background-color:white;
+	padding:0px;
+	margin:0px;
+	overflow:hidden;
+	color:blue;
+	
+}
+.navbar a:hover{
+	background-color:white;
+}
+.navbar li{
+	float:left;
+	padding-left:20px;
+}
+	

@@ -1,0 +1,44 @@
+.fire{
+	background-color:brown;
+	height:50px;
+	width:200px;
+	margin-left:550px;
+	color:white;
+}
+.navbar a{
+	color:blue;
+	text-decoration:none;
+	display:block;
+	text-align:center;
+}
+.navbar ul{
+	list-style-type:none;
+	background-color:white;
+	padding:0px;
+	margin:0px;
+	overflow:hidden;
+	color:blue;
+	
+}
+.navbar a:hover{
+
+	background-color:white;
+}
+.navbar li{
+	padding-left:20px;
+		float:left;
+}
+}
+.table{
+	margin-left:550px;
+	margin-top:-5px;
+	text-align:center;
+}
+.bow{
+	background-color:purple;
+	height:20px;
+	width:1250px;
+	text-align:right;
+	color:white;
+}
+	

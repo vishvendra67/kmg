@@ -1,0 +1,97 @@
+.navbar a{
+	color:blue;
+	text-decoration:none;
+	display:block;
+	text-align:center;
+}
+.navbar ul{
+	list-style-type:none;
+	background-color:white;
+	padding:0px;
+	margin:0px;
+	overflow:hidden;
+	color:blue;
+}
+.navbar a:hover{
+	background-color:white;
+	border-top: 2px solid brown;
+}
+.navbar li{
+	float:left;
+	padding-left:20px;
+}
+.crow{
+	margin-top:-7px;
+	text-align:center;
+}
+.neon{
+	background-color:blue;
+	width:1200px;
+	height:500px;
+	border:3px solid blue;
+}
+.ink{
+	margin-left:450px;
+	font-size:25px;
+}
+.blow{
+	font-size:10px;
+	margin-left:450px;
+}
+.van{
+	font-size:10px;
+	margin-left:400px;
+}
+.us{
+	margin-left:750px;
+	margin-top:-95px;
+	font-size:25px;
+}
+.how{
+margin-left:750px;
+font-size:10px;	
+}
+.left{
+	margin-left:750px;
+	font-size:10px;
+}
+.right{
+	margin-left:750px;
+	font-size:10px;
+}	
+.go{
+	margin-left:500px;
+}
+.flow{
+	margin-left:550px;
+	margin-top:-20px;
+}
+.doe{
+	background-color:white;
+	height:250px;
+	width:500px;
+	margin-left:400px;
+}
+.spray{
+	margin-left:50px;
+}
+.deep{
+	margin-left:250px;
+	margin-top:-55px;
+}
+.gray{
+	margin-left:50px;
+}
+.pray{
+	margin-left:250px;
+	margin-top:-55px;
+}
+.dull{
+	margin-left:150px;
+}
+.cain{
+	margin-left:150px;
+}
+.frame{
+margin-left:130px;
+}

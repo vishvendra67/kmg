@@ -1,0 +1,112 @@
+.op{
+	background-color:orange;
+	color:white;
+	text-align:center;
+}
+.navbar a{
+	color:blue;
+	text-decoration:none;
+	display:block;
+	text-align:center;
+}
+.navbar ul{
+	list-style-type:none;
+	background-color:white;
+	padding:0px;
+	margin:0px;
+	overflow:hidden;
+	color:blue;
+}
+.navbar a:hover{
+	background-color:white;
+	border-top: 2px solid brown;
+}
+.navbar li{
+	float:left;
+	padding-left:20px;
+}
+
+.set a{
+	color:white;
+	text-decoration:none;
+	display:block;
+	text-align:center;
+}
+.set ul{
+	list-style-type:none;
+	background-color:green;
+	height:20px;
+	width:650px;
+	text-align:center;
+	padding:0px;
+	margin:0px;
+	overflow:hidden;
+	color:blue;
+}
+.set a:hover{
+	background-color:green;
+	margin-left:200px;
+}
+.set li{
+	float:right;
+	padding-left:20px;
+}
+.vk{
+	text-align:center;
+	color:green;
+}
+.vp{
+	border-top:2px solid orange;
+	border-left:6px solid orange;
+	border-right:6px solid orange;
+	border-bottom:40px solid orange;
+	width:1000px;
+	height:350px;
+}
+.ko{
+	
+}
+.sa{
+	
+}
+.ut{
+	
+}
+.dp{
+	
+}
+.dd{
+}
+.v{
+}
+.hii{
+	margin-left:450px;
+	margin-top:-275px;
+}
+.no{
+	margin-left:450px;
+}
+.know{
+	 margin-left:450px;
+}
+.type{
+	margin-left:450px;
+}
+.page{
+	margin-left:450px;
+}
+.crow{
+	margin-left:450px;
+}
+.clip{
+	margin-left:450px;
+}
+.quote{
+	margin-left:350px;
+	margin-left:350px;
+}
+.cite{
+	 text-align:right;
+	 color:blue;
+	 font-size:22px;
+}
